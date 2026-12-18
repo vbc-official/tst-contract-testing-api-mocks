@@ -1,0 +1,17 @@
+{
+  "name": "tst-contract-testing-api-mocks",
+  "displayName": "Consumer-Driven Contract Testing and Deterministic API Mocking (Kiểm thử hợp đồng API và giả lập HTTP ổn định)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-contract-testing-api-mocks",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Consumer-Driven Contract Testing and Deterministic API Mocking | Kiểm thử hợp đồng API và giả lập HTTP ổn định - Ngăn ngừa sai lệch tích hợp giữa các service bằng consumer-driven",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-contract-testing-api-mocks (Kiểm thử hợp đồng API và giả lập HTTP ổn định) to my current task",
+    "Validate inputs and checklist for tst-contract-testing-api-mocks"
+  ]
+}
